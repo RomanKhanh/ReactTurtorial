@@ -1,0 +1,14 @@
+.tab {
+  background: transparent;
+  border: none;
+  color: #ee08e6;
+  font-size: 16px;
+  cursor: pointer;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* hover */
+.tab:hover {
+  color: #fff;
+}

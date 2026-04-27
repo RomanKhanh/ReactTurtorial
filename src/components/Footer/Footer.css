@@ -1,0 +1,33 @@
+.footer {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.footer h2 {
+  color: #808080;
+  margin-bottom: 15px;
+}
+
+/* tabs */
+.footer-tabs {
+  display: flex;
+  gap: 20px;
+}
+
+/* button style */
+.tab {
+  background: transparent;
+  border: none;
+  color: #ee08e6;
+  font-size: 16px;
+  cursor: pointer;
+  padding-bottom: 5px;
+  transition: all 0.3s ease;
+}
+
+/* hover */
+.tab:hover {
+  color: #fff;
+}

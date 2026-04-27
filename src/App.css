@@ -1,0 +1,33 @@
+.app-container {
+  min-height: 100vh; /* 🔥 full màn hình */
+  display: flex;
+  flex-direction: column;
+}
+
+/* đẩy phần content giãn ra */
+.container {
+  flex: 1; /* 🔥 chiếm phần còn lại */
+  width: 600px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer {
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto;
+  text-align: left;
+}
+
+.footer h2 {
+  color: #808080;
+  margin-bottom: 15px;
+}
+
+/* tabs */
+.footer-tabs {
+  display: flex;
+  gap: 20px;
+}

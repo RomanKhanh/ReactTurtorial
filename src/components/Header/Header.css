@@ -1,0 +1,19 @@
+.App-header {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #e0e0e0;
+}
+
+.App-header h1,
+.App-header p {
+  margin: 0;
+}
+
+.App-header img {
+  height: 30vmin;
+  pointer-events: none;
+}
